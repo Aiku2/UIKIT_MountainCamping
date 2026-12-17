@@ -1,0 +1,15 @@
+﻿.wrapper { display: flex; flex-direction: column; gap: 6px; }
+.checkboxWrapper { flex-direction: row; align-items: center; cursor: pointer; }
+
+.label { font-size: 14px; font-weight: 500; color: var(--forest-dark); }
+.input {
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text-main);
+  font-size: 15px;
+  outline: none;
+}
+.input:focus { border-color: var(--forest-accent); }
+.checkbox { width: 18px; height: 18px; accent-color: var(--forest-accent); cursor: pointer; }

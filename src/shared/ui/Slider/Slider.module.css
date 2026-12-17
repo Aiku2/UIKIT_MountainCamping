@@ -1,0 +1,17 @@
+﻿.viewport {
+  position: relative;
+  overflow-x: auto;
+  width: 100%;
+  border-radius: var(--radius);
+  scrollbar-width: thin;
+}
+.track {
+  position: relative;
+  height: 100%;
+}
+.slide {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  padding-right: 12px;
+}

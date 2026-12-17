@@ -1,0 +1,7 @@
+﻿.h1 { font-size: 32px; font-weight: 800; color: var(--forest-dark); }
+.h2 { font-size: 24px; font-weight: 700; color: var(--forest-dark); }
+.body { font-size: 16px; font-weight: 400; }
+.caption { font-size: 13px; color: var(--text-muted); }
+
+.muted { color: var(--text-muted); }
+.accent { color: var(--forest-accent); }
